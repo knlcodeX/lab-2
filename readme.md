@@ -7,7 +7,7 @@ Implementação da passagem direta (Forward Pass) de um bloco Encoder completo d
    `pip install numpy pandas`
 
 2. Execute o script principal:
-   `python encoder.py`
+   `lab 2.py`
 
 ## Estrutura e Fluxo
 O código simula a entrada de uma frase, converte para IDs através de um vocabulário e cria os embeddings. O tensor passa por um loop de 6 camadas idênticas, aplicando:
@@ -19,4 +19,5 @@ O código simula a entrada de uma frase, converte para IDs através de um vocabu
 A saída final é a Matriz Z, preservando as dimensões originais de entrada `(Batch_size, Sequence_Length, d_model)`.
 
 ## Nota de Crédito
+
 Foi Usado Gemini para estudo da teoria, entendimento das bibliotecas e de como construir o script.
